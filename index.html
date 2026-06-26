@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eneng miklasih | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Mika<span>.dev</span></a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HOME / HERO ===== -->
+  <section id="home" class="hero">
+    <div class="container hero-container">
+      <div class="hero-text">
+        <p class="hero-greeting">Halo, perkenalkan saya</p>
+        <h1 class="hero-name">ENENG MIKLASIH</h1>
+        <h2 class="hero-role"><span id="typed-text"></span><span class="cursor">|</span></h2>
+        <p class="hero-desc">
+          Mahasiswa Sistem Informasi yang antusias di bidang pengembangan sistem,
+          perancangan basis data, dan dokumentasi proses bisnis menggunakan UML.
+          Terbiasa bekerja dalam tim dan memimpin proyek-proyek perkuliahan dari
+          tahap analisis hingga presentasi akhir.
+        </p>
+        <div class="hero-buttons">
+          <a href="#portfolio" class="btn btn-primary">Lihat Portfolio</a>
+          <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/USERNAME-GITHUB-LU" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/USERNAME-LINKEDIN-LU" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://instagram.com/USERNAME-IG-LU" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="hero-img-wrapper">
+          <img src="assets/profile.jpeg" alt="Foto Profil Eneng Miklasih" id="profileImg" />
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="Scroll ke bawah">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section about">
+    <div class="container">
+      <p class="section-tag">Kenali Saya</p>
+      <h2 class="section-title">About Me</h2>
+
+      <div class="about-content">
+        <div class="about-image">
+          <img src="assets/CV.png" alt="Foto Eneng Miklasih sedang bekerja" />
+        </div>
+
+        <div class="about-text">
+          <p>
+            Saya adalah mahasiswa Program Studi Sistem Informasi yang tertarik pada
+            perancangan sistem informasi, pemodelan basis data, dan analisis proses
+            bisnis. Selama masa kuliah, saya banyak terlibat dalam proyek kelompok
+            sebagai ketua tim, mulai dari perancangan ERD, pembuatan diagram UML
+            (use case, sequence, activity, class), hingga penyusunan dokumen analisis
+            kebutuhan sistem.
+          </p>
+          <p>
+            Saya senang mempelajari hal baru di bidang teknologi, khususnya yang
+            berkaitan dengan pengembangan aplikasi dan pengolahan data. Saat ini saya
+            sedang memperdalam kemampuan dalam pengembangan web sebagai bagian dari
+            perjalanan menjadi seorang System Analyst maupun Software Engineer di
+            masa depan.
+          </p>
+
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-label">Nama</span>
+              <span class="info-value">ENENG MIKLASIH</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">NIM</span>
+              <span class="info-value">23109750001</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Program Studi</span>
+              <span class="info-value">Sistem Informasi</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Lokasi</span>
+              <span class="info-value">Pandeglang, Banten</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Email</span>
+              <span class="info-value">enengmika5@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Status</span>
+              <span class="info-value">Mahasiswa Aktif</span>
+            </div>
+          </div>
+
+          <a href="assets/CV.pdf" class="btn btn-primary" download>
+            <i class="fa-solid fa-download"></i> Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <p class="section-tag">Kemampuan</p>
+      <h2 class="section-title">Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <i class="fa-solid fa-diagram-project"></i>
+          <h3>UML &amp; Modeling</h3>
+          <p>Use Case, Sequence, Activity, dan Class Diagram menggunakan Enterprise Architect.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--level:85%"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <i class="fa-solid fa-database"></i>
+          <h3>Database Design</h3>
+          <p>Perancangan ERD (Chen Notation), normalisasi, dan LRS untuk sistem informasi.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--level:80%"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <i class="fa-solid fa-code"></i>
+          <h3>HTML, CSS &amp; JavaScript</h3>
+          <p>Membangun halaman web statis yang responsif dan interaktif.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--level:70%"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <i class="fa-solid fa-file-powerpoint"></i>
+          <h3>Microsoft Office</h3>
+          <p>Word, Excel, dan PowerPoint untuk dokumentasi dan presentasi proyek.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--level:90%"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <i class="fa-solid fa-users"></i>
+          <h3>Team Leadership</h3>
+          <p>Memimpin koordinasi tugas kelompok, pembagian peran, dan penyusunan laporan akhir.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--level:85%"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <i class="fa-solid fa-chart-line"></i>
+          <h3>Data Analysis</h3>
+          <p>Dasar text mining &amp; clustering data menggunakan Python (NLTK, scikit-learn).</p>
+          <div class="skill-bar"><div class="skill-fill" style="--level:65%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO ===== -->
+  <section id="portfolio" class="section portfolio">
+    <div class="container">
+      <p class="section-tag">Hasil Karya</p>
+      <h2 class="section-title">Portfolio / Projects</h2>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="system">Sistem</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+
+        <div class="portfolio-card" data-category="web">
+          <div class="portfolio-img">
+            <img src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?w=600&q=80" alt="EcoCart - Aplikasi Belanja Online Ramah Lingkungan" />
+            <div class="portfolio-overlay">
+              <div class="overlay-links">
+                <a href="#" target="_blank" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="#" target="_blank" aria-label="Source code"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>EcoCart</h3>
+            <p>Platform e-commerce konsep untuk produk ramah lingkungan dengan fitur keranjang belanja dan filter kategori dinamis.</p>
+            <div class="tech-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="mobile">
+          <div class="portfolio-img">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80" alt="StudyMate - Aplikasi Manajemen Tugas Mahasiswa" />
+            <div class="portfolio-overlay">
+              <div class="overlay-links">
+                <a href="#" target="_blank" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="#" target="_blank" aria-label="Source code"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>StudyMate</h3>
+            <p>Konsep aplikasi mobile untuk manajemen tugas dan jadwal kuliah mahasiswa, dilengkapi reminder otomatis.</p>
+            <div class="tech-tags">
+              <span>Figma</span><span>UI/UX</span><span>Prototype</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="system">
+          <div class="portfolio-img">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" alt="Krispy Bites - Sistem Basis Data Restoran" />
+            <div class="portfolio-overlay">
+              <div class="overlay-links">
+                <a href="#" target="_blank" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="#" target="_blank" aria-label="Source code"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Krispy Bites Database</h3>
+            <p>Perancangan ERD dan relasi 7 tabel untuk sistem manajemen pesanan restoran fiktif menggunakan notasi Chen.</p>
+            <div class="tech-tags">
+              <span>MySQL</span><span>ERD</span><span>Database Design</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="system">
+          <div class="portfolio-img">
+            <img src="https://images.unsplash.com/photo-1556740758-90de374c12ad?w=600&q=80" alt="Sistem Kasir POS" />
+            <div class="portfolio-overlay">
+              <div class="overlay-links">
+                <a href="#" target="_blank" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="#" target="_blank" aria-label="Source code"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>POS Cashier System Modeling</h3>
+            <p>Pemodelan UML sequence diagram untuk sistem kasir, mencakup proses login, transaksi penjualan, dan pembayaran.</p>
+            <div class="tech-tags">
+              <span>UML</span><span>Enterprise Architect</span><span>System Design</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="web">
+          <div class="portfolio-img">
+            <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=600&q=80" alt="Company Landing Page" />
+            <div class="portfolio-overlay">
+              <div class="overlay-links">
+                <a href="#" target="_blank" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="#" target="_blank" aria-label="Source code"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>Brandify Landing Page</h3>
+            <p>Landing page fiktif untuk startup digital marketing, dilengkapi animasi scroll dan formulir kontak interaktif.</p>
+            <div class="tech-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="mobile">
+          <div class="portfolio-img">
+            <img src="https://images.unsplash.com/photo-1576153192396-180ecef2a715?w=600&q=80" alt="FitTrack - Aplikasi Pelacak Kebugaran" />
+            <div class="portfolio-overlay">
+              <div class="overlay-links">
+                <a href="#" target="_blank" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="#" target="_blank" aria-label="Source code"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h3>FitTrack</h3>
+            <p>Konsep aplikasi pelacak aktivitas olahraga harian dengan visualisasi progres mingguan.</p>
+            <div class="tech-tags">
+              <span>Figma</span><span>Mobile UI</span><span>Prototype</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <p class="section-tag">Hubungi Saya</p>
+      <h2 class="section-title">Contact</h2>
+
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>enengmika5@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <h4>Telepon / WhatsApp</h4>
+              <p>+62 838-4137-9198</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h4>Lokasi</h4>
+              <p>Pandeglang, Banten, Indonesia</p>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/USERNAME-GITHUB-LU" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/USERNAME-LINKEDIN-LU" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://instagram.com/USERNAME-IG-LU" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Nama</label>
+            <input type="text" id="name" name="name" placeholder="Nama lengkap kamu" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="emailkamu@contoh.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tulis pesan kamu di sini..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            <i class="fa-solid fa-paper-plane"></i> Kirim Pesan
+          </button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <a href="#home" class="logo">Mika<span>.dev</span></a>
+      <p>&copy; <span id="year"></span> Eneng Miklasih. Dibuat untuk Tugas Pemrograman Web 1.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/USERNAME-GITHUB-LU" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/USERNAME-LINKEDIN-LU" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://instagram.com/USERNAME-IG-LU" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      <a href="#home" class="back-to-top" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
